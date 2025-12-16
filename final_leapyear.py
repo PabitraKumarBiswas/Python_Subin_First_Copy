@@ -1,0 +1,10 @@
+year = input("Please input a year: ")
+year = int(year)
+
+if year % 100 != 0 and year % 4 == 0:
+    print(year, " is a Leap Year")
+elif year % 100 == 0 and year % 400 == 0:
+    print(year, " is a Leap Year")
+else:
+    print(year, "is not a Leap Year")
+    
